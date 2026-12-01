@@ -294,3 +294,7 @@ section[id], article[id] { scroll-margin-top: 90px; }
 .resultado h3 { font-family: "Fraunces", Georgia, serif; font-size: 1.6rem; margin: 0 0 12px; color: #111111; }
 .resultado p { color: #5B6B65; margin: 0 0 10px; }
 @media (max-width: 760px) { .resultado { grid-template-columns: 1fr; padding: 18px; } }
+
+/* Imágenes de resultados con proporción tipo captura de TikTok */
+.resultado img { width: 100%; height: 260px; object-fit: cover; object-position: center; border-radius: 18px; }
+@media (max-width: 760px) { .resultado img { height: 200px; } }
