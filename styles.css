@@ -287,3 +287,10 @@ section[id], article[id] { scroll-margin-top: 90px; }
 
 .icono-reto, .icono-canal { color: inherit; }
 .icono-campo { width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; color: var(--tinta); }
+
+/* Sección de resultados */
+.resultado { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; background: #FFFFFF; border-radius: 22px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,.07); }
+.resultado img { width: 100%; height: auto; border-radius: 18px; display: block; }
+.resultado h3 { font-family: "Fraunces", Georgia, serif; font-size: 1.6rem; margin: 0 0 12px; color: #111111; }
+.resultado p { color: #5B6B65; margin: 0 0 10px; }
+@media (max-width: 760px) { .resultado { grid-template-columns: 1fr; padding: 18px; } }
